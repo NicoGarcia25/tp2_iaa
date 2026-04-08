@@ -1,1 +1,2 @@
 Este trabajo fue hecho para la materia aprendizaje automatico, trata sobre regresion lineal y la idea fue ver la correlacion que habia entre un gas contaminante y otro grupo de gases, para ver con cual en especifico podriamos predecir en el futuro la presencia de este gas contaminante sin tener que medirlo y solo midiendo los otros.
+en la segunda parte del trabajo se trata de hacer ajustes al modelo para predecir de forma mas eficiente esto que buscamos.
